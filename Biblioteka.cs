@@ -6,5 +6,9 @@ namespace PRAK1
 {
     internal class Biblioteka
     {
+        private string название;
+        private string адрес;
+        private int годОткрытия;
     }
+
 }
